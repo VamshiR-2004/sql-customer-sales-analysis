@@ -1,0 +1,6 @@
+1. South region revenue declined ~34% year-over-year (2023 -> 2024), the steepest drop of any region, driven by reduced order frequency among South customers in H2 2024 — the clearest area for commercial follow-up.
+2. North (-22%) and West (-21%) also declined year-over-year, while East grew +18% — East is the only region trending upward and worth studying for what's working there.
+3. Furniture is the top-revenue category ($111K), more than double the next-highest category (Electronics, $58K) — but Stationery, while low-revenue, sells the second-highest unit volume, suggesting a bundling opportunity to lift its average order value.
+4. The top 15 customers by revenue (identified via RANK() window function) each generated over $2,200 in lifetime revenue — a small, high-value group worth a dedicated retention/loyalty approach.
+5. High Value customers (revenue >= $1,000) make up about a third of active customers (96 of 288) but account for roughly 65% of total revenue, while a similar share fall into the Low Value tier — a concentration worth watching and a clear group to prioritize for retention.
+6. The repeat purchase rate is 83% (customers with more than one order), indicating strong retention overall — the revenue decline in South/North/West is more about order frequency/value per customer than one-time customer churn.

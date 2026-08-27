@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price
+1,Wireless Mouse,Electronics,25.0
+2,USB-C Hub,Electronics,40.0
+3,Monitor 27in,Electronics,210.0
+4,Bluetooth Speaker,Electronics,65.0
+5,Mechanical Keyboard,Electronics,89.0
+6,Office Chair,Furniture,150.0
+7,Standing Desk,Furniture,350.0
+8,Bookshelf,Furniture,120.0
+9,Filing Cabinet,Furniture,175.0
+10,Notebook Set,Stationery,8.0
+11,Pen Pack,Stationery,6.0
+12,Desk Organizer,Stationery,14.0
+13,Sticky Notes Bulk,Stationery,5.0
+14,Running Shoes,Clothing,85.0
+15,Denim Jacket,Clothing,95.0
+16,Wool Sweater,Clothing,70.0
+17,Coffee Maker,Appliances,130.0
+18,Electric Kettle,Appliances,45.0
+19,Blender,Appliances,60.0
+20,Desk Lamp,Furniture,32.0
